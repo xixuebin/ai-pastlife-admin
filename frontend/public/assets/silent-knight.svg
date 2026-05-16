@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1600" viewBox="0 0 1200 1600" role="img" aria-label="European medieval knight portrait">
+  <defs>
+    <radialGradient id="moon" cx="50%" cy="16%" r="48%">
+      <stop offset="0%" stop-color="#f7d5b1" stop-opacity=".65"/>
+      <stop offset="45%" stop-color="#9855ff" stop-opacity=".18"/>
+      <stop offset="100%" stop-color="#070713" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#201450"/>
+      <stop offset="44%" stop-color="#090916"/>
+      <stop offset="100%" stop-color="#4a162c"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fbff"/>
+      <stop offset="18%" stop-color="#aab4c2"/>
+      <stop offset="46%" stop-color="#3d4656"/>
+      <stop offset="72%" stop-color="#cfd7df"/>
+      <stop offset="100%" stop-color="#202838"/>
+    </linearGradient>
+    <linearGradient id="cloak" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7f1d3b"/>
+      <stop offset="55%" stop-color="#2f1231"/>
+      <stop offset="100%" stop-color="#0e1020"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe39a"/>
+      <stop offset="50%" stop-color="#c58b32"/>
+      <stop offset="100%" stop-color="#6f4317"/>
+    </linearGradient>
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="35" stdDeviation="34" flood-color="#000" flood-opacity=".55"/>
+    </filter>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="9" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="1600" fill="url(#bg)"/>
+  <rect width="1200" height="1600" fill="url(#moon)"/>
+  <g opacity=".22">
+    <circle cx="172" cy="165" r="2.5" fill="#fff"/>
+    <circle cx="334" cy="238" r="2" fill="#fff"/>
+    <circle cx="878" cy="178" r="2.8" fill="#fff"/>
+    <circle cx="1015" cy="315" r="2" fill="#fff"/>
+    <circle cx="644" cy="126" r="1.8" fill="#fff"/>
+    <circle cx="105" cy="425" r="1.8" fill="#fff"/>
+    <circle cx="1098" cy="520" r="2.2" fill="#fff"/>
+  </g>
+
+  <g opacity=".4">
+    <path d="M0 1040 C170 940 350 930 510 1030 C690 1142 885 1110 1200 940 L1200 1600 L0 1600 Z" fill="#03040a"/>
+    <path d="M0 1120 C230 980 390 1040 590 1160 C770 1268 1008 1140 1200 1040 L1200 1600 L0 1600 Z" fill="#0b0c16"/>
+  </g>
+
+  <g filter="url(#softShadow)">
+    <path d="M160 1525 C245 1095 365 900 600 900 C835 900 955 1095 1040 1525 Z" fill="url(#cloak)"/>
+    <path d="M242 1515 C304 1112 420 965 600 965 C780 965 896 1112 958 1515 Z" fill="#141827"/>
+    <path d="M354 1515 C382 1170 468 1014 600 1014 C732 1014 818 1170 846 1515 Z" fill="url(#steel)"/>
+
+    <path d="M380 760 C408 585 478 472 600 472 C722 472 792 585 820 760 C840 883 775 990 600 1004 C425 990 360 883 380 760 Z" fill="url(#steel)"/>
+    <path d="M418 740 C444 618 505 546 600 546 C695 546 756 618 782 740 C794 823 752 902 600 920 C448 902 406 823 418 740 Z" fill="#171c2d"/>
+
+    <path d="M404 725 C455 650 510 618 600 618 C690 618 745 650 796 725 L782 795 C720 760 666 745 600 745 C534 745 480 760 418 795 Z" fill="#0c0f1c"/>
+    <path d="M452 728 C495 704 546 690 600 690 C654 690 705 704 748 728" fill="none" stroke="#d9e4ef" stroke-width="16" stroke-linecap="round" opacity=".72"/>
+    <path d="M470 778 L730 778" stroke="#090b14" stroke-width="38" stroke-linecap="round"/>
+    <path d="M488 778 L712 778" stroke="#d2dae4" stroke-width="9" stroke-linecap="round" opacity=".85"/>
+    <path d="M532 776 L532 815 M580 774 L580 816 M628 774 L628 816 M676 776 L676 815" stroke="#0d111c" stroke-width="10" stroke-linecap="round"/>
+
+    <path d="M365 918 C405 1008 482 1068 600 1076 C718 1068 795 1008 835 918 C758 970 682 994 600 994 C518 994 442 970 365 918 Z" fill="#c9d3dc"/>
+    <path d="M440 1065 L760 1065 L805 1270 L395 1270 Z" fill="url(#steel)"/>
+    <path d="M472 1088 L728 1088 L748 1240 L452 1240 Z" fill="#262d3c"/>
+    <path d="M600 1035 L600 1282" stroke="url(#gold)" stroke-width="24" stroke-linecap="round"/>
+    <path d="M487 1168 L713 1168" stroke="url(#gold)" stroke-width="22" stroke-linecap="round"/>
+
+    <path d="M288 1090 C368 1030 438 1015 505 1055 L452 1258 C370 1242 314 1192 260 1116 Z" fill="url(#steel)"/>
+    <path d="M912 1090 C832 1030 762 1015 695 1055 L748 1258 C830 1242 886 1192 940 1116 Z" fill="url(#steel)"/>
+    <path d="M286 1160 C226 1222 190 1326 174 1515 L322 1515 C334 1340 378 1232 452 1258 Z" fill="#202638"/>
+    <path d="M914 1160 C974 1222 1010 1326 1026 1515 L878 1515 C866 1340 822 1232 748 1258 Z" fill="#202638"/>
+  </g>
+
+  <g filter="url(#glow)">
+    <path d="M600 278 L636 387 L750 388 L658 456 L692 566 L600 500 L508 566 L542 456 L450 388 L564 387 Z" fill="url(#gold)" opacity=".9"/>
+    <path d="M600 304 L628 392 L720 392 L646 446 L674 534 L600 482 L526 534 L554 446 L480 392 L572 392 Z" fill="#ffe8a5" opacity=".45"/>
+  </g>
+
+  <path d="M90 1430 C260 1370 388 1362 520 1430 C625 1484 754 1478 1098 1350" fill="none" stroke="#ffffff" stroke-width="2" opacity=".08"/>
+  <path d="M150 1485 C330 1430 455 1435 603 1498 C745 1558 902 1504 1138 1420" fill="none" stroke="#ffffff" stroke-width="2" opacity=".06"/>
+</svg>
